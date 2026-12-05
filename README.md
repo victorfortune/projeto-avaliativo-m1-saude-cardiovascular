@@ -204,8 +204,8 @@ O projeto possui finalidade acadêmica e não constitui uma ferramenta de diagn�
 - [x] Logs de execução
 - [x] Documentação
 - [x] Testes de integridade
-- [ ] Validação de reprodutibilidade em ambiente independente
-- [ ] Revisão final e integração na branch main
+- [x] Validação de reprodutibilidade em ambiente independente
+- [x] Revisão final e integração na branch main
 
 ## Controle de versão
 
@@ -222,4 +222,4 @@ O ChatGPT foi utilizado como ferramenta de apoio ao planejamento, aprendizado, d
 
 ## Status
 
-Pipeline implementada e executada com sucesso no ambiente de desenvolvimento. Revisão final em andamento.
+Pipeline implementada, integrada à branch main e validada em ambiente virtual independente. Todos os testes de integridade foram aprovados.
