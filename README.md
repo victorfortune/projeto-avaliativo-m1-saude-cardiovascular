@@ -223,3 +223,13 @@ O ChatGPT foi utilizado como ferramenta de apoio ao planejamento, aprendizado, d
 ## Status
 
 Pipeline implementada, integrada à branch main e validada em ambiente virtual independente. Todos os testes de integridade foram aprovados.
+## 🔄 Reprodutibilidade
+
+Para reproduzir os resultados deste projeto:
+
+- Utilize a versão do Python compatível com as dependências.
+- Instale as bibliotecas necessárias.
+- Mantenha o conjunto de dados original disponível.
+- Execute o arquivo `main.py`.
+- Confira os resultados e os logs gerados pela aplicação.
+
